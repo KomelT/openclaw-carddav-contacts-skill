@@ -1,0 +1,16 @@
+{
+  "name": "carddav-contacts-helper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only CardDAV contacts helper bundled inside the skill",
+  "scripts": {
+    "test-connection": "node cli.js test-connection",
+    "list-addressbooks": "node cli.js list-addressbooks",
+    "search": "node cli.js search"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "fast-xml-parser": "^4.5.3"
+  }
+}
